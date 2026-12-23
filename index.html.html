@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LADY LAB 3D — Creatrice &amp; Maker di Stampa 3D</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Configurazione personalizzata Tailwind con la palette del logo -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lavenderBg: '#EDE6FC',
+                        royalPurple: '#6A3EA1',
+                        royalDark: '#522E80',
+                        softViolet: '#A864C8',
+                        lilacTint: '#F6F2FE',
+                        darkPlum: '#2D1B46',
+                    },
+                    fontFamily: {
+                        sans: ['"Inter"', 'sans-serif'],
+                        display: ['"Outfit"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft-purple': '0 12px 32px -8px rgba(106, 62, 161, 0.14)',
+                        'card-hover': '0 20px 40px -12px rgba(106, 62, 161, 0.22)',
+                        'logo': '0 18px 45px rgba(106, 62, 161, 0.22)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #EDE6FC;
+            color: #2D1B46;
+        }
+        /* Trama geometrica ispirata al piano di stampa 3D */
+        .print-bed-grid {
+            background-image: 
+                linear-gradient(to right, rgba(168, 100, 200, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(168, 100, 200, 0.08) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+        .card-hover {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(14px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-softViolet selection:text-white">
+
+    <!-- 1. HEADER / NAVBAR -->
+    <header class="sticky top-0 z-50 bg-lavenderBg/85 backdrop-blur-md border-b border-royalPurple/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#top" class="flex items-center gap-3 group">
+                <!-- Logo miniatura nella navbar -->
+                <div class="w-10 h-10 rounded-full bg-white shadow-sm border border-royalPurple/15 flex items-center justify-center overflow-hidden p-0.5">
+                    <img src="logo.jpg" alt="Lady Lab 3D" class="w-full h-full object-contain rounded-full">
+                </div>
+                <span class="font-display font-extrabold text-lg tracking-wide text-royalPurple group-hover:text-softViolet transition-colors">
+                    LADY LAB 3D
+                </span>
+            </a>
+
+            <!-- Link di navigazione desktop -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-darkPlum/80">
+                <a href="#chi-sono" class="hover:text-royalPurple transition-colors">Chi Sono</a>
+                <a href="#servizi" class="hover:text-royalPurple transition-colors">Servizi</a>
+                <a href="#galleria" class="hover:text-royalPurple transition-colors">Galleria Lavori</a>
+                <a href="#contatti" class="hover:text-royalPurple transition-colors">Contatti</a>
+                <a href="https://wa.me/393759195074?text=Ciao%20Lady%20Lab%203D!%20Vorrei%20informazioni%20per%20una%20stampa%20personalizzata." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-royalPurple text-white hover:bg-softViolet transition-colors shadow-sm">
+                    WhatsApp
+                </a>
+            </nav>
+
+            <!-- Bottone rapido mobile -->
+            <a href="#galleria" class="md:hidden px-3.5 py-1.5 rounded-full bg-royalPurple text-white text-xs font-semibold shadow-sm">
+                Galleria
+            </a>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- 2. HERO SECTION -->
+        <section class="relative overflow-hidden print-bed-grid pt-12 pb-16 sm:pt-16 sm:pb-24 px-4">
+            <div class="pointer-events-none absolute -top-24 -left-24 w-72 h-72 bg-softViolet/20 rounded-full blur-3xl"></div>
+            <div class="pointer-events-none absolute bottom-0 -right-24 w-80 h-80 bg-royalPurple/15 rounded-full blur-3xl"></div>
+
+            <div class="relative max-w-4xl mx-auto text-center">
+                <!-- LOGO CIRCOLARE PRINCIPALE -->
+                <div class="mx-auto mb-8 w-44 h-44 sm:w-52 sm:h-52 rounded-full p-2 bg-white shadow-logo ring-4 ring-white/80 flex items-center justify-center">
+                   <img src="logo.jpg" alt="Logo ufficiale LADY LAB 3D" class="w-full h-full object-contain rounded-full">
+                </div>
+
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 text-royalPurple text-xs sm:text-sm font-semibold shadow-sm border border-royalPurple/10 mb-5">
+                    <span class="w-2 h-2 rounded-full bg-softViolet animate-pulse"></span>
+                    Creatrice &amp; Maker di Stampa 3D
+                </div>
+                <!-- Headline principale -->
+                <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold text-darkPlum tracking-tight leading-tight mb-5">
+                    Da un'idea a un oggetto reale,<br class="hidden sm:block">
+                    <span class="text-royalPurple">layer dopo layer.</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-darkPlum/75 max-w-2xl mx-auto font-medium leading-relaxed mb-9">
+                    Stampa 3D personalizzata, progettazione CAD su misura, prototipazione rapida e creazioni uniche realizzate con passione.
+                </p>
+
+                <!-- CTA -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#galleria" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-royalPurple text-white font-semibold text-base shadow-soft-purple hover:bg-softViolet hover:shadow-card-hover transition-all duration-300">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/>
+                        </svg>
+                        Guarda i Miei Lavori
+                    </a>
+                    <a href="https://wa.me/393759195074?text=Ciao%20Lady%20Lab%203D!%20Vorrei%20informazioni%20per%20una%20stampa%20personalizzata." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-white text-royalPurple font-semibold text-base border-2 border-royalPurple/15 hover:border-softViolet hover:text-softViolet shadow-sm transition-all duration-300">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                        </svg>
+                        Scrivimi su WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. CHI SONO / LA MAKER -->
+        <section id="chi-sono" class="py-16 sm:py-24 px-4 bg-white">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                <!-- Colonna testo -->
+                <div class="lg:col-span-7">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-lavenderBg text-royalPurple text-xs font-bold uppercase tracking-wider mb-4">
+                        La Maker
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-darkPlum mb-5 leading-tight">
+                        Passione artigianale, precisione digitale e amore per la stampa 3D.
+                    </h2>
+                    <p class="text-darkPlum/75 text-base leading-relaxed mb-4">
+                        Ciao! Dietro <strong>Lady Lab 3D</strong> ci sono io: una creatrice e maker con la passione per trasformare un semplice schizzo o un file CAD in un oggetto unico, utile e rifinito con cura.
+                    </p>
+                    <p class="text-darkPlum/75 text-base leading-relaxed mb-8">
+                        Nel mio laboratorio lavoro con tecnologie di stampa <strong>FDM</strong> e <strong>SLA</strong>, prediligendo materiali eco-sostenibili e resistenti come <strong>PLA</strong> e <strong>PETG</strong>.
+                    </p>
+
+                    <!-- Pillole punti di forza
