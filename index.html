@@ -141,7 +141,7 @@
             </div>
         </section>
 
-        <!-- 3. CONTATTI RAPIDI & SOCIAL (spostata appena sopra "Passione artigianale") -->
+        <!-- 3. CONTATTI RAPIDI & SOCIAL -->
         <section id="contatti" class="py-16 sm:py-20 px-4">
             <div class="max-w-6xl mx-auto">
                 <div class="text-center max-w-2xl mx-auto mb-12">
@@ -196,17 +196,24 @@
                     </a>
 
                     <!-- Email -->
-                    <a href="mailto:ladylab3d@gmail.com" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
-                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
+                    <div class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
+                        <a href="mailto:ladylab3d@gmail.com" class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
                             <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                                 <path stroke-linecap="round" stroke-linejoin="round" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                             </svg>
-                        </div>
+                        </a>
                         <h3 class="font-display font-bold text-lg text-darkPlum mb-1">Email</h3>
-                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">ladylab3d@gmail.com</p>
-                        <span class="mt-2 text-xs text-darkPlum/60">Collaborazioni &amp; richieste</span>
-                    </a>
+                        <a href="mailto:ladylab3d@gmail.com" class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors break-all">ladylab3d@gmail.com</a>
+                        <div class="mt-3 flex items-center gap-2">
+                            <button type="button" onclick="copyEmail('ladylab3d@gmail.com', this)" class="px-3 py-1 rounded-full bg-lavenderBg text-royalPurple text-xs font-semibold hover:bg-royalPurple hover:text-white transition-colors">
+                                Copia email
+                            </button>
+                            <a href="https://mail.google.com/mail/?view=cm&to=ladylab3d@gmail.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-full bg-lilacTint border border-royalPurple/15 text-darkPlum/80 text-xs font-semibold hover:border-softViolet hover:text-royalPurple transition-colors">
+                                Gmail web
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -415,6 +422,28 @@
             const modal = document.getElementById('lightbox');
             modal.classList.add('hidden');
             document.getElementById('lightbox-img').src = '';
+        }
+        function copyEmail(email, btn) {
+            const original = btn.textContent;
+            const confirmCopy = () => {
+                btn.textContent = 'Copiata!';
+                setTimeout(() => { btn.textContent = original; }, 1800);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(email).then(confirmCopy).catch(() => fallbackCopy(email, confirmCopy));
+            } else {
+                fallbackCopy(email, confirmCopy);
+            }
+        }
+        function fallbackCopy(text, cb) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); cb(); } catch (_) {}
+            document.body.removeChild(ta);
         }
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') closeLightbox();
