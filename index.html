@@ -68,42 +68,30 @@
     <!-- 1. HEADER / NAVBAR -->
     <header class="sticky top-0 z-50 bg-lavenderBg/85 backdrop-blur-md border-b border-royalPurple/10">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <a href="#top" class="flex items-center gap-3 group">
+            <a href="#top" class="flex items-center gap-3 group shrink-0">
                 <!-- Logo miniatura nella navbar -->
-                <div class="w-10 h-10 rounded-full bg-white shadow-sm border border-royalPurple/15 flex items-center justify-center overflow-hidden p-0.5">
-                    <!-- Per usare il tuo file immagine, sostituisci l'<svg> qui sotto con: <img src="logo.jpg" alt="Lady Lab 3D" class="w-full h-full object-cover rounded-full"> -->
-                    <svg viewBox="0 0 100 100" class="w-full h-full" aria-hidden="true">
-                        <circle cx="50" cy="50" r="48" fill="#FFFFFF"/>
-                        <!-- Corona -->
-                        <path d="M35 34 L38 20 L46 28 L52 16 L58 28 L66 21 L63 36 Z" fill="#A864C8"/>
-                        <circle cx="38" cy="19" r="2.2" fill="#A864C8"/>
-                        <circle cx="52" cy="15" r="2.5" fill="#A864C8"/>
-                        <circle cx="66" cy="20" r="2.2" fill="#A864C8"/>
-                        <!-- Profilo stilizzato -->
-                        <path d="M36 74 C40 66, 42 58, 38 54 C32 54, 29 49, 32 45 C29 42, 31 37, 37 35 C46 31, 61 36, 62 47 C63 54, 57 59, 53 60 C53 65, 57 70, 62 74 Z" fill="#6A3EA1"/>
-                        <!-- Ondulazioni layer stampa 3D -->
-                        <path d="M38 40 Q48 36 58 43 M40 45 Q49 42 57 48 M43 50 Q50 48 56 52" stroke="#EDE6FC" stroke-width="2" fill="none" stroke-linecap="round"/>
-                    </svg>
+                <div class="w-10 h-10 aspect-square shrink-0 rounded-full bg-white shadow-sm border border-royalPurple/15 overflow-hidden">
+                    <img src="logo.jpg" alt="Lady Lab 3D" class="w-full h-full object-cover object-center rounded-full block">
                 </div>
-                <span class="font-display font-extrabold text-lg tracking-wide text-royalPurple group-hover:text-softViolet transition-colors">
+                <span class="font-display font-extrabold text-lg tracking-wide text-royalPurple group-hover:text-softViolet transition-colors whitespace-nowrap">
                     LADY LAB 3D
                 </span>
             </a>
 
             <!-- Link di navigazione desktop -->
             <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-darkPlum/80">
+                <a href="#contatti" class="hover:text-royalPurple transition-colors">Contatti</a>
                 <a href="#chi-sono" class="hover:text-royalPurple transition-colors">Chi Sono</a>
                 <a href="#servizi" class="hover:text-royalPurple transition-colors">Servizi</a>
-                <a href="#galleria" class="hover:text-royalPurple transition-colors">Galleria Gratuita GitHub</a>
-                <a href="#contatti" class="hover:text-royalPurple transition-colors">Contatti</a>
-                <a href="#galleria" class="px-4 py-2 rounded-full bg-royalPurple text-white hover:bg-softViolet transition-colors shadow-sm">
-                    Scarica STL
+                <a href="#galleria" class="hover:text-royalPurple transition-colors">Galleria Lavori</a>
+                <a href="https://wa.me/393759195074?text=Ciao%20Lady%20Lab%203D!%20Vorrei%20informazioni%20per%20una%20stampa%20personalizzata." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-royalPurple text-white hover:bg-softViolet transition-colors shadow-sm">
+                    WhatsApp
                 </a>
             </nav>
 
             <!-- Bottone rapido mobile -->
-            <a href="#galleria" class="md:hidden px-3.5 py-1.5 rounded-full bg-royalPurple text-white text-xs font-semibold shadow-sm">
-                Galleria STL
+            <a href="#galleria" class="md:hidden px-3.5 py-1.5 rounded-full bg-royalPurple text-white text-xs font-semibold shadow-sm shrink-0">
+                Galleria
             </a>
         </div>
     </header>
@@ -115,13 +103,9 @@
             <div class="pointer-events-none absolute bottom-0 -right-24 w-80 h-80 bg-royalPurple/15 rounded-full blur-3xl"></div>
 
             <div class="relative max-w-4xl mx-auto text-center">
-                <!--
-                    LOGO CIRCOLARE PRINCIPALE:
-                    Per inserire la tua immagine esatta, sostituisci l'elemento <svg> qui sotto con:
-                    <img src="logo.jpg" alt="Logo ufficiale LADY LAB 3D" class="w-full h-full object-cover rounded-full">
-                -->
-                <div class="mx-auto mb-8 w-44 h-44 sm:w-52 sm:h-52 rounded-full p-2 bg-white shadow-logo ring-4 ring-white/80 flex items-center justify-center">
-                   <img src="logo.jpg" alt="Logo ufficiale LADY LAB 3D" class="w-full h-full object-contain rounded-full">
+                <!-- LOGO CIRCOLARE PRINCIPALE -->
+                <div class="mx-auto mb-8 w-44 h-44 sm:w-52 sm:h-52 aspect-square rounded-full bg-white shadow-logo ring-4 ring-white/80 overflow-hidden">
+                    <img src="logo.jpg" alt="Logo ufficiale LADY LAB 3D" class="w-full h-full object-cover object-center rounded-full block">
                 </div>
 
                 <!-- Badge -->
@@ -136,7 +120,7 @@
                 </h1>
 
                 <p class="text-base sm:text-lg text-darkPlum/75 max-w-2xl mx-auto font-medium leading-relaxed mb-9">
-                    Stampa 3D personalizzata, progettazione CAD su misura, prototipazione rapida e una raccolta di file STL open-source gratuiti pronti da stampare.
+                    Stampa 3D personalizzata, progettazione CAD su misura, prototipazione rapida e creazioni uniche realizzate con cura.
                 </p>
 
                 <!-- CTA -->
@@ -145,9 +129,9 @@
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/>
                         </svg>
-                        Esplora la Galleria GitHub
+                        Guarda la Galleria Lavori
                     </a>
-                    <a href="https://wa.me/390000000000?text=Ciao%20Lady%20Lab%203D!%20Vorrei%20informazioni%20per%20una%20stampa%20personalizzata." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-white text-royalPurple font-semibold text-base border-2 border-royalPurple/15 hover:border-softViolet hover:text-softViolet shadow-sm transition-all duration-300">
+                    <a href="https://wa.me/393759195074?text=Ciao%20Lady%20Lab%203D!%20Vorrei%20informazioni%20per%20una%20stampa%20personalizzata." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-white text-royalPurple font-semibold text-base border-2 border-royalPurple/15 hover:border-softViolet hover:text-softViolet shadow-sm transition-all duration-300">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
                         </svg>
@@ -157,7 +141,77 @@
             </div>
         </section>
 
-        <!-- 3. CHI SONO / LA MAKER -->
+        <!-- 3. CONTATTI RAPIDI & SOCIAL (spostata appena sopra "Passione artigianale") -->
+        <section id="contatti" class="py-16 sm:py-20 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-white text-royalPurple text-xs font-bold uppercase tracking-wider mb-3 shadow-sm">
+                        Contatti Rapidi
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-darkPlum mb-3">
+                        Parliamo del tuo prossimo progetto
+                    </h2>
+                    <p class="text-darkPlum/70 text-sm sm:text-base">
+                        Seguimi sui social per vedere le stampe in corso oppure contattami direttamente per un preventivo gratuito.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- Instagram -->
+                    <a href="https://instagram.com/ladylab3d" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-darkPlum mb-1">Instagram</h3>
+                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">@ladylab3d</p>
+                        <span class="mt-2 text-xs text-darkPlum/60">Reel, backstage e novità</span>
+                    </a>
+
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/393759195074?text=Ciao%20Lady%20Lab%203D!%20Vorrei%20informazioni%20per%20una%20stampa%20personalizzata." target="_blank" rel="noopener noreferrer" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-darkPlum mb-1">WhatsApp</h3>
+                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">Scrivimi su WhatsApp</p>
+                        <span class="mt-2 text-xs text-darkPlum/60">375 919 5074 • Risposta rapida</span>
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-darkPlum mb-1">Facebook</h3>
+                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">Lady Lab 3D</p>
+                        <span class="mt-2 text-xs text-darkPlum/60">Community &amp; creazioni</span>
+                    </a>
+
+                    <!-- Email -->
+                    <a href="mailto:info@ladylab3d.it" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-darkPlum mb-1">Email</h3>
+                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">info@ladylab3d.it</p>
+                        <span class="mt-2 text-xs text-darkPlum/60">Collaborazioni &amp; richieste</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CHI SONO / LA MAKER -->
         <section id="chi-sono" class="py-16 sm:py-24 px-4 bg-white">
             <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
                 <!-- Colonna testo -->
@@ -172,7 +226,7 @@
                         Ciao! Dietro <strong>Lady Lab 3D</strong> ci sono io: una creatrice e maker con la passione per trasformare un semplice schizzo o un file CAD in un oggetto unico, utile e rifinito con cura.
                     </p>
                     <p class="text-darkPlum/75 text-base leading-relaxed mb-8">
-                        Nel mio laboratorio lavoro con tecnologie di stampa <strong>FDM</strong> e <strong>SLA</strong>, prediligendo materiali eco-sostenibili e resistenti come <strong>PLA</strong> e <strong>PETG</strong>. Credo fortemente nella condivisione: per questo metto a disposizione della community una galleria gratuita di modelli 3D su GitHub.
+                        Nel mio laboratorio lavoro con tecnologie di stampa <strong>FDM</strong> e <strong>SLA</strong>, prediligendo materiali eco-sostenibili e resistenti come <strong>PLA</strong> e <strong>PETG</strong>.
                     </p>
 
                     <!-- Pillole punti di forza -->
@@ -228,7 +282,7 @@
                         <ol class="space-y-4 text-sm text-darkPlum/80">
                             <li class="flex items-start gap-3">
                                 <span class="w-6 h-6 rounded-full bg-softViolet text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
-                                <span><strong>Idea &amp; Consulenza:</strong> Mi racconti cosa vuoi realizzare o mi invii il tuo file STL/STEP.</span>
+                                <span><strong>Idea &amp; Consulenza:</strong> Mi racconti cosa vuoi realizzare o mi invii la tua richiesta su WhatsApp.</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <span class="w-6 h-6 rounded-full bg-softViolet text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
@@ -244,130 +298,59 @@
             </div>
         </section>
 
-        <!-- 4. CONTATTI RAPIDI & SOCIAL -->
-        <section id="contatti" class="py-16 sm:py-20 px-4">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center max-w-2xl mx-auto mb-12">
-                    <span class="inline-block px-3.5 py-1 rounded-full bg-white text-royalPurple text-xs font-bold uppercase tracking-wider mb-3 shadow-sm">
-                        Contatti Rapidi
-                    </span>
-                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-darkPlum mb-3">
-                        Parliamo del tuo prossimo progetto
-                    </h2>
-                    <p class="text-darkPlum/70 text-sm sm:text-base">
-                        Seguimi sui social per vedere le stampe in corso oppure contattami direttamente per un preventivo gratuito.
-                    </p>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                    <!-- Instagram -->
-                    <a href="https://instagram.com/ladylab3d" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
-                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
-                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                            </svg>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-darkPlum mb-1">Instagram</h3>
-                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">@ladylab3d</p>
-                        <span class="mt-2 text-xs text-darkPlum/60">Reel, backstage e novità</span>
-                    </a>
-
-                    <!-- WhatsApp -->
-                    <a href="https://wa.me/390000000000" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
-                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
-                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-                            </svg>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-darkPlum mb-1">WhatsApp</h3>
-                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">Scrivimi in chat</p>
-                        <span class="mt-2 text-xs text-darkPlum/60">Risposta rapida &amp; preventivi</span>
-                    </a>
-
-                    <!-- Facebook -->
-                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
-                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
-                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
-                            </svg>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-darkPlum mb-1">Facebook</h3>
-                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">Lady Lab 3D</p>
-                        <span class="mt-2 text-xs text-darkPlum/60">Community &amp; creazioni</span>
-                    </a>
-
-                    <!-- Email -->
-                    <a href="mailto:info@ladylab3d.it" class="group bg-white rounded-3xl p-6 shadow-soft-purple border border-royalPurple/10 card-hover hover:border-softViolet flex flex-col items-center text-center">
-                        <div class="w-14 h-14 rounded-2xl bg-lavenderBg text-royalPurple flex items-center justify-center mb-4 group-hover:bg-royalPurple group-hover:text-white transition-colors duration-300">
-                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                            </svg>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-darkPlum mb-1">Email</h3>
-                        <p class="text-sm font-semibold text-royalPurple group-hover:text-softViolet transition-colors">info@ladylab3d.it</p>
-                        <span class="mt-2 text-xs text-darkPlum/60">Collaborazioni &amp; file CAD</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- 5. GALLERIA GRATUITA (INTEGRAZIONE GITHUB) -->
+        <!-- 5. GALLERIA LAVORI (FOTO E VIDEO) -->
         <section id="galleria" class="py-16 sm:py-24 px-4 bg-white rounded-t-[2.5rem] sm:rounded-t-[3.5rem] shadow-[0_-10px_40px_rgba(106,62,161,0.06)]">
             <div class="max-w-6xl mx-auto">
-                <!-- Intestazione sezione -->
-                <div class="text-center max-w-3xl mx-auto mb-10">
+                <div class="text-center max-w-3xl mx-auto mb-12">
                     <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-lavenderBg text-royalPurple text-xs font-bold uppercase tracking-wider mb-4">
-                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
-                        </svg>
-                        Open Source su GitHub
+                        Portfolio Foto &amp; Video
                     </span>
                     <h2 class="font-display text-3xl sm:text-4xl font-bold text-darkPlum mb-4">
-                        Galleria Gratuita di Modelli 3D
+                        Galleria Lavori
                     </h2>
                     <p class="text-darkPlum/75 text-sm sm:text-base leading-relaxed">
-                        Scarica gratuitamente i miei file <strong>STL</strong> e <strong>3MF</strong> ospitati su GitHub. Ogni progetto include impostazioni consigliate di stampa per ottenere subito il miglior risultato.
+                        Alcune creazioni realizzate in laboratorio. Carica le tue foto o i tuoi video su GitHub e aggiorna i nomi file qui sotto.
                     </p>
                 </div>
 
-                <!-- Pannello stato integrazione GitHub -->
-                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-lilacTint border border-royalPurple/15 rounded-2xl px-5 py-4 mb-8">
-                    <div class="flex items-center gap-3 text-sm text-darkPlum/85">
-                        <span id="repo-status-dot" class="w-2.5 h-2.5 rounded-full bg-softViolet shrink-0"></span>
-                        <span id="repo-status-text">
-                            Repository collegato: <strong id="repo-name-label" class="text-royalPurple">ladylab3d/free-models</strong> (modalità anteprima demo)
-                        </span>
-                    </div>
-                    <a id="repo-top-link" href="https://github.com/ladylab3d/free-models" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-royalPurple hover:text-softViolet underline underline-offset-4 whitespace-nowrap">
-                        Apri repository su GitHub &rarr;
-                    </a>
-                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- ESEMPIO FOTO 1 -->
+                    <article class="bg-lilacTint rounded-3xl overflow-hidden border border-royalPurple/10 shadow-soft-purple card-hover">
+                        <button type="button" onclick="openLightbox('logo.jpg', 'Creazione 3D 1')" class="block w-full aspect-square bg-white overflow-hidden">
+                            <img src="logo.jpg" alt="Creazione 3D 1" class="w-full h-full object-contain p-5">
+                        </button>
+                        <div class="p-5">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-softViolet mb-1">Foto</span>
+                            <h3 class="font-display font-bold text-lg text-darkPlum">Titolo Lavoro 1</h3>
+                            <p class="text-sm text-darkPlum/70 mt-1">Sostituisci <code>logo.jpg</code> con la tua foto caricata su GitHub.</p>
+                        </div>
+                    </article>
 
-                <!-- Schede filtro per categoria -->
-                <div class="flex flex-wrap items-center justify-center gap-2 mb-10" id="filter-tabs" role="tablist" aria-label="Filtra modelli per categoria">
-                    <button type="button" data-filter="Tutti" class="filter-tab px-4 py-2 rounded-full text-sm font-semibold transition-all bg-royalPurple text-white shadow-sm">
-                        Tutti
-                    </button>
-                    <button type="button" data-filter="Organizer" class="filter-tab px-4 py-2 rounded-full text-sm font-semibold transition-all bg-lavenderBg text-royalPurple hover:bg-softViolet hover:text-white">
-                        Organizer
-                    </button>
-                    <button type="button" data-filter="Decorazioni" class="filter-tab px-4 py-2 rounded-full text-sm font-semibold transition-all bg-lavenderBg text-royalPurple hover:bg-softViolet hover:text-white">
-                        Decorazioni
-                    </button>
-                    <button type="button" data-filter="Accessori Tech" class="filter-tab px-4 py-2 rounded-full text-sm font-semibold transition-all bg-lavenderBg text-royalPurple hover:bg-softViolet hover:text-white">
-                        Accessori Tech
-                    </button>
-                    <button type="button" data-filter="Cosplay/Gadget" class="filter-tab px-4 py-2 rounded-full text-sm font-semibold transition-all bg-lavenderBg text-royalPurple hover:bg-softViolet hover:text-white">
-                        Cosplay/Gadget
-                    </button>
-                </div>
+                    <!-- ESEMPIO VIDEO 1 -->
+                    <article class="bg-lilacTint rounded-3xl overflow-hidden border border-royalPurple/10 shadow-soft-purple card-hover">
+                        <div class="w-full aspect-square bg-darkPlum overflow-hidden flex items-center justify-center">
+                            <video src="video1.mp4" controls playsinline class="w-full h-full object-cover">
+                                Il tuo browser non supporta la riproduzione video.
+                            </video>
+                        </div>
+                        <div class="p-5">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-softViolet mb-1">Video</span>
+                            <h3 class="font-display font-bold text-lg text-darkPlum">Titolo Video 1</h3>
+                            <p class="text-sm text-darkPlum/70 mt-1">Carica <code>video1.mp4</code> su GitHub per riprodurlo qui.</p>
+                        </div>
+                    </article>
 
-                <!-- Griglia Modelli 3D -->
-                <div id="models-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- Le card vengono generate dinamicamente da JavaScript -->
+                    <!-- ESEMPIO FOTO 2 -->
+                    <article class="bg-lilacTint rounded-3xl overflow-hidden border border-royalPurple/10 shadow-soft-purple card-hover">
+                        <button type="button" onclick="openLightbox('lavoro2.jpg', 'Creazione 3D 2')" class="block w-full aspect-square bg-white overflow-hidden">
+                            <img src="lavoro2.jpg" alt="Creazione 3D 2" onerror="this.src='logo.jpg'; this.className='w-full h-full object-contain p-5';" class="w-full h-full object-cover">
+                        </button>
+                        <div class="p-5">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-softViolet mb-1">Foto</span>
+                            <h3 class="font-display font-bold text-lg text-darkPlum">Titolo Lavoro 2</h3>
+                            <p class="text-sm text-darkPlum/70 mt-1">Carica <code>lavoro2.jpg</code> su GitHub per mostrare la foto.</p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -394,7 +377,7 @@
                         <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                     </svg>
                 </a>
-                <a href="https://wa.me/390000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-white text-royalPurple flex items-center justify-center shadow-sm hover:bg-royalPurple hover:text-white transition-colors">
+                <a href="https://wa.me/393759195074?text=Ciao%20Lady%20Lab%203D!%20Vorrei%20informazioni%20per%20una%20stampa%20personalizzata." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-white text-royalPurple flex items-center justify-center shadow-sm hover:bg-royalPurple hover:text-white transition-colors">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
                     </svg>
@@ -410,236 +393,32 @@
                         <path stroke-linecap="round" stroke-linejoin="round" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                     </svg>
                 </a>
-                <a href="https://github.com/ladylab3d/free-models" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded-full bg-white text-royalPurple flex items-center justify-center shadow-sm hover:bg-royalPurple hover:text-white transition-colors">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                        <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
-                    </svg>
-                </a>
             </div>
         </div>
     </footer>
 
-    <!-- LOGICA JAVASCRIPT E CONFIGURAZIONE GITHUB -->
+    <!-- MODALE ANTEPRIMA IMMAGINE -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
+        <button type="button" aria-label="Chiudi" onclick="closeLightbox()" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white text-2xl flex items-center justify-center transition">&times;</button>
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[85vh] rounded-2xl shadow-2xl object-contain" onclick="event.stopPropagation()">
+    </div>
+
     <script>
-        /**
-         * CONFIGURAZIONE GITHUB
-         * Inserisci qui il tuo username e il nome del tuo repository pubblico.
-         * Se enableLiveFetch è true, la pagina proverà a leggere automaticamente i file .stl / .3mf
-         * dal tuo repository tramite le API pubbliche di GitHub; in caso contrario mostrerà le card demo.
-         */
-        const GITHUB_CONFIG = {
-            username: 'ladylab3d',
-            repository: 'free-models',
-            branch: 'main',
-            enableLiveFetch: false // Imposta su true quando hai creato il repository pubblico su GitHub
-        };
-
-        // Modelli dimostrativi (usati come anteprima o fallback)
-        const FALLBACK_MODELS = [
-            {
-                title: 'Organizer Esagonale Modulare',
-                category: 'Organizer',
-                description: 'Contenitore componibile da scrivania per penne, pennelli e strumenti da maker.',
-                material: 'PLA / PETG',
-                layerHeight: '0.20 mm',
-                supports: 'No',
-                downloadUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                githubUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                iconPath: '<path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>'
-            },
-            {
-                title: 'Vaso Spirale Ondulato',
-                category: 'Decorazioni',
-                description: 'Vaso moderno pensato per la stampa rapida in modalità vaso (spiral vase).',
-                material: 'PLA Silk',
-                layerHeight: '0.24 mm',
-                supports: 'No',
-                downloadUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                githubUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                iconPath: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-2.5 0-4 2-4 4 0 2 1 3.5 1 5.5 0 3-2 4.5-2 7a1.5 1.5 0 001.5 1.5h7a1.5 1.5 0 001.5-1.5c0-2.5-2-4-2-7 0-2 1-3.5 1-5.5 0-2-1.5-4-4-4z"/>'
-            },
-            {
-                title: 'Stand Cuffie Minimal',
-                category: 'Accessori Tech',
-                description: 'Supporto elegante e stabile per cuffie over-ear, con base antiscivolo.',
-                material: 'PETG',
-                layerHeight: '0.20 mm',
-                supports: 'No',
-                downloadUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                githubUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                iconPath: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 18v-6a9 9 0 0118 0v6"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/>'
-            },
-            {
-                title: 'Portachiavi Corona Lady Lab',
-                category: 'Cosplay/Gadget',
-                description: 'Portachiavi multicolore a cambio filamento rapido, ideale come piccolo regalo.',
-                material: 'PLA',
-                layerHeight: '0.16 mm',
-                supports: 'No',
-                downloadUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                githubUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                iconPath: '<path stroke-linecap="round" stroke-linejoin="round" d="M5 16L3 7l5.5 4L12 5l3.5 6L21 7l-2 9H5zm0 3h14"/>'
-            },
-            {
-                title: 'Clip Passacavi Scrivania',
-                category: 'Accessori Tech',
-                description: 'Set di clip a incastro per tenere in ordine cavi USB-C e alimentatori.',
-                material: 'PETG / PLA',
-                layerHeight: '0.16 mm',
-                supports: 'No',
-                downloadUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                githubUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                iconPath: '<path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>'
-            },
-            {
-                title: 'Portagioie a Foglia',
-                category: 'Decorazioni',
-                description: 'Svuotatasche e portaanelli organico dal design delicato e contemporaneo.',
-                material: 'PLA Matte',
-                layerHeight: '0.16 mm',
-                supports: 'No',
-                downloadUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                githubUrl: `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`,
-                iconPath: '<path stroke-linecap="round" stroke-linejoin="round" d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>'
-            }
-        ];
-
-        let allModels = [...FALLBACK_MODELS];
-        let activeCategory = 'Tutti';
-
-        const gridEl = document.getElementById('models-grid');
-        const filterButtons = document.querySelectorAll('.filter-tab');
-        const repoStatusText = document.getElementById('repo-status-text');
-        const repoStatusDot = document.getElementById('repo-status-dot');
-        const repoTopLink = document.getElementById('repo-top-link');
-
-        // Aggiorna i riferimenti al repository configurato
-        function updateRepoLinks() {
-            const repoUrl = `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`;
-            repoTopLink.href = repoUrl;
-            document.getElementById('repo-name-label').textContent = `${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}`;
+        function openLightbox(src, alt) {
+            const modal = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            img.src = src;
+            img.alt = alt || 'Anteprima lavoro';
+            modal.classList.remove('hidden');
         }
-
-        // Renderizza le card della galleria
-        function renderModels() {
-            const filtered = activeCategory === 'Tutti'
-                ? allModels
-                : allModels.filter(m => m.category === activeCategory);
-
-            if (filtered.length === 0) {
-                gridEl.innerHTML = `
-                    <div class="col-span-full text-center py-12 bg-lilacTint rounded-3xl border border-royalPurple/10">
-                        <p class="font-display font-bold text-lg text-royalPurple">Nessun modello in questa categoria</p>
-                        <p class="text-sm text-darkPlum/70 mt-1">Seleziona "Tutti" per esplorare l'intera raccolta gratuita.</p>
-                    </div>`;
-                return;
-            }
-
-            gridEl.innerHTML = filtered.map((model, idx) => `
-                <article class="animate-fade-up bg-white rounded-3xl border border-royalPurple/12 shadow-soft-purple overflow-hidden flex flex-col card-hover hover:border-softViolet" style="animation-delay: ${idx * 60}ms">
-                    <!-- Anteprima visiva -->
-                    <div class="relative h-40 bg-gradient-to-br from-lavenderBg via-lilacTint to-[#E2D2FB] flex items-center justify-center p-6">
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/90 text-royalPurple text-xs font-bold shadow-sm">
-                            ${model.category}
-                        </span>
-                        <div class="w-16 h-16 rounded-2xl bg-white/90 text-royalPurple shadow-sm flex items-center justify-center">
-                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                ${model.iconPath}
-                            </svg>
-                        </div>
-                    </div>
-
-                    <!-- Contenuto card -->
-                    <div class="p-6 flex flex-col flex-1">
-                        <h3 class="font-display font-bold text-lg text-darkPlum mb-2">
-                            ${model.title}
-                        </h3>
-                        <p class="text-sm text-darkPlum/70 leading-relaxed mb-4 flex-1">
-                            ${model.description}
-                        </p>
-
-                        <!-- Specifiche di stampa -->
-                        <div class="grid grid-cols-3 gap-2 py-3 px-3 rounded-2xl bg-lilacTint text-center mb-5">
-                            <div>
-                                <p class="text-[10px] font-bold uppercase tracking-wider text-royalPurple/70">Materiale</p>
-                                <p class="text-xs font-semibold text-darkPlum mt-0.5">${model.material}</p>
-                            </div>
-                            <div class="border-x border-royalPurple/10">
-                                <p class="text-[10px] font-bold uppercase tracking-wider text-royalPurple/70">Layer</p>
-                                <p class="text-xs font-semibold text-darkPlum mt-0.5">${model.layerHeight}</p>
-                            </div>
-                            <div>
-                                <p class="text-[10px] font-bold uppercase tracking-wider text-royalPurple/70">Supporti</p>
-                                <p class="text-xs font-semibold text-darkPlum mt-0.5">${model.supports}</p>
-                            </div>
-                        </div>
-
-                        <!-- Pulsanti azione -->
-                        <div class="grid grid-cols-2 gap-2.5">
-                            <a href="${model.downloadUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-royalPurple text-white text-xs font-semibold hover:bg-softViolet transition-colors shadow-sm">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/>
-                                </svg>
-                                Scarica STL
-                            </a>
-                            <a href="${model.githubUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-lavenderBg text-royalPurple text-xs font-semibold hover:bg-royalPurple hover:text-white transition-colors">
-                                Vedi su GitHub
-                            </a>
-                        </div>
-                    </div>
-                </article>
-            `).join('');
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox');
+            modal.classList.add('hidden');
+            document.getElementById('lightbox-img').src = '';
         }
-
-        // Caricamento opzionale reale dalle API pubbliche di GitHub
-        async function fetchGitHubModels() {
-            if (!GITHUB_CONFIG.enableLiveFetch) return;
-            try {
-                const apiUrl = `https://api.github.com/repos/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}/contents?ref=${GITHUB_CONFIG.branch}`;
-                const res = await fetch(apiUrl);
-                if (!res.ok) throw new Error('Repository non trovato o non pubblico');
-                const files = await res.json();
-                const stlFiles = files.filter(f => /\.(stl|3mf)$/i.test(f.name));
-
-                if (stlFiles.length > 0) {
-                    allModels = stlFiles.map(file => ({
-                        title: file.name.replace(/\.(stl|3mf)$/i, '').replace(/[-_]/g, ' '),
-                        category: 'Gadget',
-                        description: 'Modello 3D gratuito caricato direttamente dal repository GitHub ufficiale di Lady Lab 3D.',
-                        material: 'PLA / PETG',
-                        layerHeight: '0.20 mm',
-                        supports: 'Auto',
-                        downloadUrl: file.download_url || file.html_url,
-                        githubUrl: file.html_url,
-                        iconPath: '<path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/>'
-                    }));
-                    repoStatusDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0';
-                    repoStatusText.innerHTML = `Sincronizzato in tempo reale con <strong class="text-royalPurple">${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repository}</strong> (${allModels.length} file STL/3MF)`;
-                    renderModels();
-                }
-            } catch (err) {
-                console.warn('Uso card demo di fallback:', err.message);
-            }
-        }
-
-        // Gestione click sulle schede filtro
-        filterButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                filterButtons.forEach(b => {
-                    b.classList.remove('bg-royalPurple', 'text-white', 'shadow-sm');
-                    b.classList.add('bg-lavenderBg', 'text-royalPurple');
-                });
-                btn.classList.remove('bg-lavenderBg', 'text-royalPurple');
-                btn.classList.add('bg-royalPurple', 'text-white', 'shadow-sm');
-                activeCategory = btn.dataset.filter;
-                renderModels();
-            });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
         });
-
-        // Inizializzazione
-        updateRepoLinks();
-        renderModels();
-        fetchGitHubModels();
     </script>
 </body>
 </html>
